@@ -1,4 +1,4 @@
-﻿// Writes the sales exchange to entry.txt
+// Writes the sales exchange to entry.txt
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || '.';
 const fs = await import('node:fs');
 const text = `To Walt, who runs a second-hand bookshop with 11,000 books and no list. From Shelf List, $0.10 a book, first shelf free, stop anytime.
